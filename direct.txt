@@ -1,0 +1,7 @@
+# 个人强制直连域名（每行一个域名，# 开头为注释）
+# 默认按后缀匹配（如 yuketang.cn 匹配 yuketang.cn 及 *.yuketang.cn）
+# 如需仅精确匹配单个域名，请在前面加 =（例如 =example.com）
+
+yuketang.cn
+xuetangonline.com
+zcmu.edu.cn
